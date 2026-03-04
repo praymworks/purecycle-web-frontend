@@ -1,0 +1,352 @@
+[
+  {
+    "id": 1,
+    "name": "View Users",
+    "slug": "view_users",
+    "module": "User Management",
+    "description": "Can view user list and details"
+  },
+  {
+    "id": 2,
+    "name": "Create Users",
+    "slug": "create_users",
+    "module": "User Management",
+    "description": "Can create new user accounts"
+  },
+  {
+    "id": 3,
+    "name": "Edit Users",
+    "slug": "edit_users",
+    "module": "User Management",
+    "description": "Can edit user information"
+  },
+  {
+    "id": 4,
+    "name": "Delete Users",
+    "slug": "delete_users",
+    "module": "User Management",
+    "description": "Can delete user accounts"
+  },
+  {
+    "id": 5,
+    "name": "Approve Users",
+    "slug": "approve_users",
+    "module": "User Management",
+    "description": "Can approve or reject user registrations"
+  },
+  {
+    "id": 6,
+    "name": "Suspend Users",
+    "slug": "suspend_users",
+    "module": "User Management",
+    "description": "Can suspend or unsuspend user accounts"
+  },
+  {
+    "id": 7,
+    "name": "Export Users",
+    "slug": "export_users",
+    "module": "User Management",
+    "description": "Can export user data to CSV/Excel"
+  },
+  {
+    "id": 8,
+    "name": "View Reports",
+    "slug": "view_reports",
+    "module": "Reports Management",
+    "description": "Can view waste collection reports"
+  },
+  {
+    "id": 9,
+    "name": "Create Reports",
+    "slug": "create_reports",
+    "module": "Reports Management",
+    "description": "Can submit new reports"
+  },
+  {
+    "id": 10,
+    "name": "Edit Reports",
+    "slug": "edit_reports",
+    "module": "Reports Management",
+    "description": "Can edit report details"
+  },
+  {
+    "id": 11,
+    "name": "Delete Reports",
+    "slug": "delete_reports",
+    "module": "Reports Management",
+    "description": "Can delete reports"
+  },
+  {
+    "id": 12,
+    "name": "Update Report Status",
+    "slug": "update_report_status",
+    "module": "Reports Management",
+    "description": "Can change report status (Pending, In Progress, Resolved)"
+  },
+  {
+    "id": 13,
+    "name": "Add Report Remarks",
+    "slug": "add_report_remarks",
+    "module": "Reports Management",
+    "description": "Can add staff remarks to reports"
+  },
+  {
+    "id": 14,
+    "name": "Export Reports",
+    "slug": "export_reports",
+    "module": "Reports Management",
+    "description": "Can export reports to PDF/Excel"
+  },
+  {
+    "id": 15,
+    "name": "View Announcements",
+    "slug": "view_announcements",
+    "module": "Announcements",
+    "description": "Can view announcements"
+  },
+  {
+    "id": 16,
+    "name": "Create Announcements",
+    "slug": "create_announcements",
+    "module": "Announcements",
+    "description": "Can create new announcements"
+  },
+  {
+    "id": 17,
+    "name": "Edit Announcements",
+    "slug": "edit_announcements",
+    "module": "Announcements",
+    "description": "Can edit announcements"
+  },
+  {
+    "id": 18,
+    "name": "Delete Announcements",
+    "slug": "delete_announcements",
+    "module": "Announcements",
+    "description": "Can delete announcements"
+  },
+  {
+    "id": 19,
+    "name": "Publish Announcements",
+    "slug": "publish_announcements",
+    "module": "Announcements",
+    "description": "Can publish or unpublish announcements"
+  },
+  {
+    "id": 20,
+    "name": "View Schedules",
+    "slug": "view_schedules",
+    "module": "Schedules",
+    "description": "Can view collection schedules"
+  },
+  {
+    "id": 21,
+    "name": "Create Schedules",
+    "slug": "create_schedules",
+    "module": "Schedules",
+    "description": "Can create new schedules"
+  },
+  {
+    "id": 22,
+    "name": "Edit Schedules",
+    "slug": "edit_schedules",
+    "module": "Schedules",
+    "description": "Can edit schedules"
+  },
+  {
+    "id": 23,
+    "name": "Delete Schedules",
+    "slug": "delete_schedules",
+    "module": "Schedules",
+    "description": "Can delete schedules"
+  },
+  {
+    "id": 24,
+    "name": "Update Schedule Status",
+    "slug": "update_schedule_status",
+    "module": "Schedules",
+    "description": "Can update schedule completion status"
+  },
+  {
+    "id": 25,
+    "name": "View Analytics",
+    "slug": "view_analytics",
+    "module": "Analytics",
+    "description": "Can view analytics dashboard"
+  },
+  {
+    "id": 26,
+    "name": "View User Statistics",
+    "slug": "view_user_statistics",
+    "module": "Analytics",
+    "description": "Can view user-related statistics"
+  },
+  {
+    "id": 27,
+    "name": "View Report Statistics",
+    "slug": "view_report_statistics",
+    "module": "Analytics",
+    "description": "Can view report-related statistics"
+  },
+  {
+    "id": 28,
+    "name": "Export Analytics",
+    "slug": "export_analytics",
+    "module": "Analytics",
+    "description": "Can export analytics data"
+  },
+  {
+    "id": 29,
+    "name": "View Roles",
+    "slug": "view_roles",
+    "module": "Access Control",
+    "description": "Can view roles list"
+  },
+  {
+    "id": 30,
+    "name": "Create Roles",
+    "slug": "create_roles",
+    "module": "Access Control",
+    "description": "Can create new roles"
+  },
+  {
+    "id": 31,
+    "name": "Edit Roles",
+    "slug": "edit_roles",
+    "module": "Access Control",
+    "description": "Can edit roles"
+  },
+  {
+    "id": 32,
+    "name": "Delete Roles",
+    "slug": "delete_roles",
+    "module": "Access Control",
+    "description": "Can delete roles"
+  },
+  {
+    "id": 33,
+    "name": "View Permissions",
+    "slug": "view_permissions",
+    "module": "Access Control",
+    "description": "Can view permissions list"
+  },
+  {
+    "id": 34,
+    "name": "Assign Permissions",
+    "slug": "assign_permissions",
+    "module": "Access Control",
+    "description": "Can assign permissions to roles"
+  },
+  {
+    "id": 35,
+    "name": "Create Permissions",
+    "slug": "create_permissions",
+    "module": "Access Control",
+    "description": "Can create new permissions"
+  },
+  {
+    "id": 36,
+    "name": "Edit Permissions",
+    "slug": "edit_permissions",
+    "module": "Access Control",
+    "description": "Can edit permissions"
+  },
+  {
+    "id": 37,
+    "name": "Delete Permissions",
+    "slug": "delete_permissions",
+    "module": "Access Control",
+    "description": "Can delete permissions"
+  },
+  {
+    "id": 38,
+    "name": "View Dashboard",
+    "slug": "view_dashboard",
+    "module": "Dashboard",
+    "description": "Can access main dashboard"
+  },
+  {
+    "id": 39,
+    "name": "View Statistics",
+    "slug": "view_statistics",
+    "module": "Dashboard",
+    "description": "Can view dashboard statistics"
+  },
+  {
+    "id": 40,
+    "name": "View Activity Logs",
+    "slug": "view_activity_logs",
+    "module": "Dashboard",
+    "description": "Can view recent activity logs"
+  },
+  {
+    "id": 41,
+    "name": "View Profile",
+    "slug": "view_profile",
+    "module": "Profile",
+    "description": "Can view own profile"
+  },
+  {
+    "id": 42,
+    "name": "Edit Profile",
+    "slug": "edit_profile",
+    "module": "Profile",
+    "description": "Can edit own profile"
+  },
+  {
+    "id": 43,
+    "name": "Change Password",
+    "slug": "change_password",
+    "module": "Profile",
+    "description": "Can change own password"
+  },
+  {
+    "id": 44,
+    "name": "View Notifications",
+    "slug": "view_notifications",
+    "module": "Notifications",
+    "description": "Can view notifications"
+  },
+  {
+    "id": 45,
+    "name": "Mark Notifications Read",
+    "slug": "mark_notifications_read",
+    "module": "Notifications",
+    "description": "Can mark notifications as read"
+  },
+  {
+    "id": 46,
+    "name": "Delete Notifications",
+    "slug": "delete_notifications",
+    "module": "Notifications",
+    "description": "Can delete notifications"
+  },
+  {
+    "id": 47,
+    "name": "View System Settings",
+    "slug": "view_system_settings",
+    "module": "System Settings",
+    "description": "Can view system settings"
+  },
+  {
+    "id": 48,
+    "name": "Edit System Settings",
+    "slug": "edit_system_settings",
+    "module": "System Settings",
+    "description": "Can edit system settings"
+  },
+  {
+    "id": 49,
+    "name": "Manage Backup",
+    "slug": "manage_backup",
+    "module": "System Settings",
+    "description": "Can manage system backups"
+  },
+  {
+    "id": 50,
+    "name": "View Audit Logs",
+    "slug": "view_audit_logs",
+    "module": "System Settings",
+    "description": "Can view audit logs"
+  }
+]

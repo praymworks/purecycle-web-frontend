@@ -1,0 +1,134 @@
+[
+  {
+    "id": "ADM-001",
+    "name": "Josh Gracxiosa",
+    "email": "admin@purecycle.com",
+    "contactNo": "09769783746",
+    "role": "Admin",
+    "status": "Approved",
+    "dateCreated": "2025-01-01"
+  },
+  {
+    "id": "STF-001",
+    "name": "Everly Santos",
+    "email": "staff@purecycle.com",
+    "contactNo": "09123456789",
+    "role": "Staff",
+    "status": "Approved",
+    "dateCreated": "2025-01-15"
+  },
+  {
+    "id": "STF-002",
+    "name": "Maria Garcia",
+    "email": "maria.staff@purecycle.com",
+    "contactNo": "09987654321",
+    "role": "Staff",
+    "status": "Approved",
+    "dateCreated": "2025-02-01"
+  },
+  {
+    "id": "PL-001",
+    "name": "Juan Dela Cruz",
+    "email": "juan@gmail.com",
+    "contactNo": "09876758498",
+    "role": "Purok Leader",
+    "barangay": "Poblacion",
+    "purok": "Purok 5",
+    "status": "Approved",
+    "dateCreated": "2025-09-14",
+    "documents": {
+      "validId": "valid-id-001.jpg",
+      "barangayId": "brgy-id-001.jpg",
+      "appointmentLetter": "appointment-001.pdf"
+    }
+  },
+  {
+    "id": "BO-002",
+    "name": "Jonathan G. Buslon",
+    "email": "jonathan@gmail.com",
+    "contactNo": "09507306781",
+    "role": "Business Owner",
+    "barangay": "Poblacion",
+    "purok": "Purok 7",
+    "businessName": "Tinglasang Lutong Bahay",
+    "businessType": "Karendriya",
+    "businessAddress": "Poblacion, Panab an",
+    "status": "Pending",
+    "dateCreated": "2025-09-01",
+    "documents": {
+      "businessPermit": "permit-002.pdf",
+      "dtiDocument": "dti-002.pdf",
+      "validId": "valid-id-002.jpg"
+    }
+  },
+  {
+    "id": "PL-003",
+    "name": "Maria Santos",
+    "email": "maria.santos@gmail.com",
+    "contactNo": "09123456789",
+    "role": "Purok Leader",
+    "barangay": "Poblacion",
+    "purok": "Purok 1",
+    "status": "Approved",
+    "dateCreated": "2025-08-20",
+    "documents": {
+      "validId": "valid-id-003.jpg",
+      "barangayId": "brgy-id-003.jpg",
+      "appointmentLetter": "appointment-003.pdf"
+    }
+  },
+  {
+    "id": "BO-004",
+    "name": "Pedro Reyes",
+    "email": "pedro.reyes@gmail.com",
+    "contactNo": "09234567890",
+    "role": "Business Owner",
+    "barangay": "Poblacion",
+    "purok": "Purok 3",
+    "businessName": "Shoppers Mart",
+    "businessType": "Retail Store",
+    "businessAddress": "Poblacion, Panab an",
+    "status": "Approved",
+    "dateCreated": "2025-08-15",
+    "documents": {
+      "businessPermit": "permit-004.pdf",
+      "dtiDocument": "dti-004.pdf",
+      "validId": "valid-id-004.jpg"
+    }
+  },
+  {
+    "id": "PL-005",
+    "name": "Ana Garcia",
+    "email": "ana.garcia@gmail.com",
+    "contactNo": "09345678901",
+    "role": "Purok Leader",
+    "barangay": "Poblacion",
+    "purok": "Purok 2",
+    "status": "Rejected",
+    "dateCreated": "2025-09-10",
+    "documents": {
+      "validId": "valid-id-005.jpg",
+      "barangayId": "brgy-id-005.jpg",
+      "appointmentLetter": "appointment-005.pdf"
+    }
+  },
+  {
+    "id": "BO-006",
+    "name": "Carlos Mendoza",
+    "email": "carlos@gmail.com",
+    "contactNo": "09456789012",
+    "role": "Business Owner",
+    "barangay": "Carenderia",
+    "purok": "YL",
+    "businessName": "YL Carenderia",
+    "businessType": "Food Service",
+    "businessAddress": "YL, Carenderia",
+    "status": "Suspended",
+    "dateCreated": "2025-07-05",
+    "documents": {
+      "businessPermit": "permit-006.pdf",
+      "dtiDocument": "dti-006.pdf",
+      "validId": "valid-id-006.jpg"
+    }
+  }
+]

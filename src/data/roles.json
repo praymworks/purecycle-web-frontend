@@ -1,0 +1,81 @@
+[
+  {
+    "id": 1,
+    "name": "Admin",
+    "slug": "admin",
+    "description": "Full system access with all permissions",
+    "userCount": 2,
+    "isSystem": true,
+    "permissions": [
+      "view_users", "create_users", "edit_users", "delete_users", "approve_users",
+      "view_reports", "create_reports", "edit_reports", "delete_reports", "update_report_status",
+      "view_announcements", "create_announcements", "edit_announcements", "delete_announcements",
+      "view_schedules", "create_schedules", "edit_schedules", "delete_schedules",
+      "view_analytics", "view_roles", "create_roles", "edit_roles", "delete_roles",
+      "view_permissions", "assign_permissions"
+    ],
+    "createdAt": "2025-01-01",
+    "updatedAt": "2025-01-01"
+  },
+  {
+    "id": 2,
+    "name": "Staff",
+    "slug": "staff",
+    "description": "Limited access for staff members",
+    "userCount": 3,
+    "isSystem": true,
+    "permissions": [
+      "view_reports", "edit_reports", "update_report_status",
+      "view_announcements", "create_announcements", "edit_announcements",
+      "view_schedules"
+    ],
+    "createdAt": "2025-01-15",
+    "updatedAt": "2025-02-10"
+  },
+  {
+    "id": 3,
+    "name": "Purok Leader",
+    "slug": "purok_leader",
+    "description": "Purok leaders can submit and view reports",
+    "userCount": 10,
+    "isSystem": false,
+    "permissions": [
+      "view_reports", "create_reports",
+      "view_announcements",
+      "view_schedules"
+    ],
+    "createdAt": "2025-01-20",
+    "updatedAt": "2025-02-15"
+  },
+  {
+    "id": 4,
+    "name": "Business Owner",
+    "slug": "business_owner",
+    "description": "Business owners can submit reports",
+    "userCount": 9,
+    "isSystem": false,
+    "permissions": [
+      "view_reports", "create_reports",
+      "view_announcements",
+      "view_schedules"
+    ],
+    "createdAt": "2025-01-25",
+    "updatedAt": "2025-02-20"
+  },
+  {
+    "id": 5,
+    "name": "Viewer",
+    "slug": "viewer",
+    "description": "Read-only access for monitoring",
+    "userCount": 0,
+    "isSystem": false,
+    "permissions": [
+      "view_reports",
+      "view_announcements",
+      "view_schedules",
+      "view_analytics"
+    ],
+    "createdAt": "2025-02-01",
+    "updatedAt": "2025-02-01"
+  }
+]
